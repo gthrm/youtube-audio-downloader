@@ -1,0 +1,11 @@
+{
+  "spotify": {
+    "clientId": "your_spotify_client_id_here",
+    "clientSecret": "your_spotify_client_secret_here"
+  },
+  "lastfm": {
+    "apiKey": "your_lastfm_api_key_here"
+  },
+  "outputDir": "./downloads",
+  "quality": "highestaudio"
+}

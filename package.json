@@ -1,0 +1,45 @@
+{
+  "name": "youtube-audio-downloader",
+  "version": "1.0.0",
+  "description": "Tool for downloading YouTube videos as audio with automatic metadata tagging",
+  "main": "src/index.js",
+  "bin": {
+    "youtube-music-dl": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "example": "node example.js",
+    "cli": "node src/cli.js"
+  },
+  "keywords": [
+    "youtube",
+    "audio",
+    "downloader",
+    "music",
+    "metadata",
+    "mp3"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@distube/ytdl-core": "^4.13.5",
+    "axios": "^1.6.2",
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "fluent-ffmpeg": "^2.1.2",
+    "inquirer": "^8.2.7",
+    "node-id3": "^0.2.6",
+    "progress": "^2.0.3",
+    "sharp": "^0.34.3",
+    "spotify-web-api-node": "^5.0.2",
+    "youtube-search": "^1.1.6",
+    "youtube-search-api": "^1.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

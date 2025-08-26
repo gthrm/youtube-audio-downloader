@@ -1,0 +1,24 @@
+# Пример файла со списком треков для поиска и скачивания
+# Формат: "Исполнитель - Название трека" или просто "Название трека"
+# Строки начинающиеся с # игнорируются
+
+# Популярные треки
+Imagine Dragons - Believer
+The Weeknd - Blinding Lights
+Dua Lipa - Levitating
+
+# Редкие треки
+Morris Lewis - The Enchzatress
+Ata Kak - Obaa Sima
+Faith Gage - Song Is Simple
+
+# Классика
+Queen - Bohemian Rhapsody
+Michael Jackson - Billie Jean
+The Beatles - Hey Jude
+
+# Можно добавлять просто названия без исполнителя
+# В этом случае поиск будет только по названию
+Shape of You
+Despacito
+Uptown Funk

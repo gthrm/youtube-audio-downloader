@@ -1,0 +1,10 @@
+# Пример файла со списком URL для пакетного скачивания
+# Один URL на строку, строки начинающиеся с # игнорируются
+
+# Пример URLs (замените на реальные)
+https://www.youtube.com/watch?v=VIDEO_ID_1
+https://www.youtube.com/watch?v=VIDEO_ID_2
+https://www.youtube.com/watch?v=VIDEO_ID_3
+
+# Можно добавить комментарии
+# https://www.youtube.com/watch?v=VIDEO_ID_4  # Этот URL закомментирован
